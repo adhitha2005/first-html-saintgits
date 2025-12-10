@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First HTML Page</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 style="color: rgb(14, 14, 228); background-color: rgb(211, 114, 211);">
+            welcome to saintgits - HTML SESSION
+        </h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">home</a></li>
+            <li><a href="#">projects</a></li>
+            <li><a href="#">contact me</a></li>
+        </ul>
+    </nav>
+
+
+
+    <main>
+
+        <!-- Added class "underline" to underline heading -->
+        <h3 class="underline">Important Tags</h3>
+        <article>
+            <section>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Consectetur sed voluptate aspernatur corporis adipisci exercitationem,
+                    in voluptatum reprehenderit odio atque quaerat odit dicta esse itaque
+                    hic obcaecati omnis ipsa consequatur.
+                </p>
+
+                <ul>
+                    <li>header</li>
+                    <li>footer</li>
+                    <li>nav</li>
+                </ul>
+
+                <ol>
+                    <li>aside</li>
+                    <li>main</li>
+                    <li>figure</li>
+                    <li>article</li>
+                </ol>
+            </section>
+
+            <figure>
+                <img src="https://tse4.mm.bing.net/th/id/OIP.RRjdmY0Fq3KEYQ19Y8UyVAHaE5" width="500" alt="Flower image">
+            </figure>
+
+            <figure>
+                <img src="image/16-flowers.jpg" width="500" alt="Flowers image">
+                <figcaption>Beautiful Flowers</figcaption>
+            </figure>
+
+        </article>
+
+        <article>
+            <h3>Useful Links</h3>
+            <section>
+                <ul>
+                    <li>
+                        <a href="https://www.google.com/" target="_blank">Google Home Page</a>
+                    </li>
+
+                    <li>
+                        <a href="https://i2.wp.com/youmeandtrends.com/wp-content/uploads/2015/11/beautiful-flowers-pictures-free-download.jpg" target="_blank">
+                            <img src="image/beautiful-flowers-pictures-free-download.webp" width="500" alt="">
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </article>
+
+        <article>
+            <form>
+                <h3>Registration Form</h3>
+
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="number">Number:</label>
+                    <input type="number" id="number" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="department">Department:</label>
+                    <select id="department" name="department">
+                        <option value="">Select department</option>
+                        <option value="cs">CS</option>
+                        <option value="er">ER</option>
+                        <option value="ch">CH</option>
+                        <option value="ft">FT</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <p>
+                        <input type="radio" id="male" name="gender" value="m">

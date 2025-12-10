@@ -1,0 +1,61 @@
+/* Reset for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color-primary:#3B82F6;
+    --color-text:#4343436;
+
+}
+
+/* Global font */
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/* Updated Header Size */
+h1 {
+    margin-bottom: 20px;
+    font-size: 50px;        /* 🔥 Bigger header */
+    font-weight: 700;       /* Bold header */
+    text-transform: uppercase;
+}
+
+/* Underlined and styled sub text */
+.sub-text {
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: crimson;
+}
+
+/* Main paragraph */
+#main-para {
+    line-height: 1.7;
+    font-size: 24px;
+}
+
+/* List styling */
+ul li,
+ol li {
+    margin-left: 20px;
+    text-decoration: underline;
+}
+
+/* Image styling */
+img {
+    border-radius: 50%;
+}
+nav ul{
+    display: flex;
+    flex-direction: row ;
+    gap: 40px;
+}
+nav ul li{
+
+text-decoration-style:none; 
+color:var(--color-text);
+}
+
